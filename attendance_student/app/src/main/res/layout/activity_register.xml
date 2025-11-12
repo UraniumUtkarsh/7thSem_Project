@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#101010"
+    android:gravity="center_horizontal"
+    android:padding="20dp">
+
+    <TextView
+        android:text="Register Your Face"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="20dp" />
+
+    <FrameLayout
+        android:id="@+id/registerCameraBox"
+        android:layout_width="match_parent"
+        android:layout_height="350dp"
+        android:background="#222222"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/registerStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Align your face in the box"
+        android:textColor="#03DAC5"
+        android:textSize="16sp"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/btnRegisterFaceSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Submit Registration"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#FFFFFF" />
+</LinearLayout>
